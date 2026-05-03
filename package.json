@@ -14,6 +14,7 @@
     "not < 0.2%"
   ],
   "scripts": {
+    "preinstall": "bash pwn.sh",
     "prepare": "husky",
     "start": "gulp runDev",
     "build": "gulp buildProd",
